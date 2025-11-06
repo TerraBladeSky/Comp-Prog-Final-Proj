@@ -1,0 +1,203 @@
+=============================================================================== 
+
+MAPUA CAFE ORDERING SYSTEM Final Project - C++ Programming
+Developer: Samuel Dela Cruz
+Institution: Mapua University
+Course: C++ Programming
+Submission Date: November 13, 2025
+
+===============================================================================
+
+[PROJECT OVERVIEW]
+
+Mapua Cafe is a fully functional console-based ordering system that simulates
+a digital cafe platform. The system allows customers to browse a menu, add
+items to their cart, manage their orders, and complete checkout with a
+detailed receipt.
+
+===============================================================================
+
+[SYSTEM FEATURES]
+
+Core Functionalities:
+
+View Menu - Display categorized menu items with codes and prices
+Add Order - Add items to cart by item code and quantity
+Remove Order - Remove items from cart by item number
+View Cart - Display current cart contents and running total
+Checkout - Generate receipt and complete order
+Additional Features Implemented:
+
+Menu Categories: Items organized into Beverages, Pastries, and Meals
+Dynamic Cart Management: Automatically updates quantities for duplicate items
+Input Validation: Comprehensive error checking for all user inputs
+Exception Handling: Custom exceptions for empty cart and invalid operations
+Receipt Generation: Professional-looking order receipt with itemized listing
+Memory Management: Proper dynamic memory allocation and deallocation
+
+===============================================================================
+
+[TECHNICAL IMPLEMENTATION]
+
+Object-Oriented Design:
+
+The system uses multiple classes to maintain clean separation of concerns:
+
+MenuItem: Represents individual menu items (code, name, category, price)
+CartItem: Manages items in the cart with quantity tracking
+Menu: Handles menu initialization and item lookup
+Cart: Manages cart operations (add, remove, view, checkout)
+Utils: Provides utility functions for input validation and display
+Key C++ Concepts Demonstrated:
+
+Constructors & Destructors
+Menu class constructor initializes all menu items
+Proper destructors for memory cleanup
+Dynamic Memory Allocation
+Menu items stored in dynamic vectors
+Cart items managed with pointers
+Exception Handling
+Custom exceptions: EmptyCartException, ItemNotFoundException
+Try-catch blocks for graceful error handling
+Input validation exceptions
+String Manipulation
+Formatted output with iomanip
+String-based menu categories and item names
+Receipt generation with proper alignment
+Arrays/Vectors
+STL vectors for menu and cart storage
+Dynamic resizing as items are added/removed
+Modular Programming
+Separated into multiple header and implementation files
+Namespace organization (Utils)
+Clear function responsibilities
+
+===============================================================================
+
+[SYSTEM FLOW]
+
+Startup
+Display welcome header with ASCII art
+Initialize menu with predefined items
+Show main menu options
+Main Menu Loop
+Add Order: Display menu -> Get item code -> Get quantity -> Add to cart
+Remove Order: Display cart -> Get item number -> Remove from cart
+View Cart: Display all cart items with subtotals and total
+Checkout: Generate receipt -> Clear cart -> Thank customer
+Exit: Display goodbye message
+Error Handling
+Invalid menu choices redirect to main menu
+Invalid item codes show error message
+Negative/zero quantities rejected
+Empty cart operations handled gracefully
+Out-of-range item numbers caught
+
+===============================================================================
+
+[MENU STRUCTURE]
+
+Beverages (Item Codes: 101-204)
+
+Hot drinks: Coffee, Cappuccino, Caramel Macchiato, Hot Chocolate
+Cold drinks: Iced Coffee, Iced Latte, Matcha Frappe, Smoothie, Lemonade
+
+Pastries (Item Codes: 301-304)
+
+Chocolate Croissant
+Blueberry Muffin
+Cinnamon Roll
+Cheese Danish
+
+Meals (Item Codes: 401-403)
+
+Club Sandwich
+Caesar Salad
+Pasta Carbonara
+
+===============================================================================
+
+[COMPILATION & EXECUTION]
+
+Compilation:
+g++ main.cpp MenuItem.cpp CartItem.cpp Menu.cpp Cart.cpp utils.cpp -o MapuaCafe
+
+Execution:
+Linux/Mac:  ./MapuaCafe
+Windows:    MapuaCafe.exe
+
+Important Note:
+Upon seeing the prompt "Press enter to continue," it may need to be pressed
+twice due to input buffer handling.
+
+===============================================================================
+
+[FILE STRUCTURE]
+
+main.cpp          - Main program entry point and menu handlers
+MenuItem.h/cpp    - Menu item class definition
+CartItem.h/cpp    - Cart item class definition
+Menu.h/cpp        - Menu management class
+Cart.h/cpp        - Shopping cart class
+utils.h/cpp       - Utility functions and displays
+README.txt        - This file
+
+===============================================================================
+
+[CREATIVE ELEMENTS]
+
+Professional UI Design Box-drawn menus and receipts for visual appeal
+Categorized Menu Organized into logical product categories
+Smart Cart Logic Merges duplicate items instead of creating separate entries
+Detailed Receipt Includes subtotals, tax line (0%), and total
+ASCII Art Header Custom welcome banner for branding
+Item Number Selection User-friendly cart management by display number
+Comprehensive Feedback Success/error messages for all operations
+
+===============================================================================
+
+[LEARNING OUTCOMES DEMONSTRATED]
+
+[X] Object-oriented programming principles
+[X] Dynamic memory management
+[X] Exception handling and error recovery
+[X] Input validation and sanitization
+[X] String formatting and manipulation
+[X] Modular code organization
+[X] STL container usage (vectors)
+[X] Constructor/destructor implementation
+[X] User interface design
+[X] Real-world application simulation
+
+===============================================================================
+
+[TESTING RECOMMENDATIONS]
+
+Test adding multiple items
+Test adding same item multiple times
+Test removing items from different positions
+Test checkout with empty cart
+Test invalid inputs (letters, negatives, out-of-range)
+Test full workflow: add -> remove -> add -> checkout
+
+===============================================================================
+
+[FUTURE ENHANCEMENTS]
+
+Potential features for future development:
+
+User authentication system
+Order history tracking
+Discount codes and promotions
+Payment method selection
+Inventory management
+File-based menu persistence
+Multiple orders per session
+
+===============================================================================
+
+Thank you for reviewing this project. All requirements have been implemented
+with additional creative features to enhance the user experience.
+
+===============================================================================
+
